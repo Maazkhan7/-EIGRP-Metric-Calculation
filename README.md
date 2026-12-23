@@ -54,7 +54,7 @@ PC3 ─┘  (2950)    .1     │  R1  │ .1  1.1.1.0/24     .2 │  R2  │  .1
                         └──────┘  delay 2000           └──────┘
 ```
 
-> 📷 Add your screenshot: `![Topology](images/topology.png)`
+![Topology](images/topology-with-calculation.png)
 
 ---
 
@@ -288,6 +288,14 @@ On newer IOS, **EIGRP named mode** can use **wide (64-bit) metrics**, so very fa
 ➡️ Related: Successor 2 Paths · Unequal-Cost Load Balancing & Variance · MD5 Authentication
 
 `EIGRP` · `Composite Metric` · `Bandwidth` · `Delay` · `K-values` · `Feasible Distance` · `Path Selection` · `Routing Fundamentals`
+
+---
+
+## 📸 Screenshots
+
+**R1 show IP route metric**
+
+![R1 show IP route metric](images/r1-show-ip-route-metric.png)
 
 ---
 
